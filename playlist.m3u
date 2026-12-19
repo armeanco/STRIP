@@ -1,61 +1,58 @@
 #EXTM3U
 #EXTINF:-1 group-title="Live TV", Viasat
-https://s.viks.tv/110/index.m3u8?k=1797707368p281i441i55i02S8703e0a9d714208f77221dfd7ed7d5b4|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/110/index.m3u8?k=1797727814p71i002i232i531S1630687e5bf871d7b47aec4c9db6cab5|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", ICTV
-https://s.viks.tv/103/index.m3u8?k=1797707377p281i441i55i02S887e3cd05f640147a54be44eacca8f2b|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
-
-#EXTINF:-1 group-title="Live TV", 2+2
-https://s.viks.tv/238/index.m3u8?k=1797707386p281i441i55i02Sc40acca76a0d8a738f927058784bb3a5|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/103/index.m3u8?k=1797727823p71i002i232i531Sfec86c806426e3fc2a7ad0ca0ff00798|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", 1+1
-https://s.viks.tv/540/index.m3u8?k=1797707394p281i441i55i02S2e56edb59c4ad276285011b919bca999|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/540/index.m3u8?k=1797727840p71i002i232i531S7c4e3f1e3e7adbd84f9682c5d3c176f9|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", Pobeda
-https://s.viks.tv/218/index.m3u8?k=1797707403p281i441i55i02Se5f599a28a79a079e325994ee036888d|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/218/index.m3u8?k=1797727849p71i002i232i531Se16e16a28901efac209079aff0439096|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", MTV80
-https://s.viks.tv/174/index.m3u8?k=1797707411p281i441i55i02Sd93ec791b30a249e66d536a28769d70c|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/174/index.m3u8?k=1797727858p71i002i232i531S953d49f63d259e50c3b78e6ffec3e105|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", MTV00
-https://s.viks.tv/175/index.m3u8?k=1797707420p281i441i55i02Sd9ba21fd0235a9cd4c51ea46fd910c30|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/175/index.m3u8?k=1797727867p71i002i232i531Scabc4f3b4780c4bc86b8c4feedeccff5|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", Eralash
-https://s.viks.tv/512/index.m3u8?k=1797707428p281i441i55i02Sb3cbc0bdaf33e67c9b71d0f299dd4540|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/512/index.m3u8?k=1797727875p71i002i232i531S63d0e282706ad98c023eee626a0f10fb|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", NATGEO
-https://s.viks.tv/601/index.m3u8?k=1797707437p281i441i55i02S30542a5418663495b95e0925fe99317a|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/601/index.m3u8?k=1797727884p71i002i232i531S96f2e477b90d18260a2cf5ca7c2f7041|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", EUROSPORT2
-https://s.viks.tv/595/index.m3u8?k=1797707445p281i441i55i02S4fe249a265b135c67fe0ba1f99b0969f|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/595/index.m3u8?k=1797727893p71i002i232i531Sf8ac22b83e0887affd20620ff3cb8ee5|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", EUROSPORT
-https://s.viks.tv/594/index.m3u8?k=1797707454p281i441i55i02Sd95a2e637b75e7ab67fd64bf08e9d338|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/594/index.m3u8?k=1797727902p71i002i232i531Sf42c375b278d80b0da94e8bb2cf83afb|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", MOSFILM
-https://s.viks.tv/235/index.m3u8?k=1797707462p281i441i55i02S8a8bf86e5b5fee3a08777b0971c94817|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/235/index.m3u8?k=1797727910p71i002i232i531S6b34eb4a1a38ea1ae64d78feae6a0d76|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", MIR
-https://s.viks.tv/587/index.m3u8?k=1797707471p281i441i55i02S1799a51fb6d8206c7dd472cca7488cc3|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/587/index.m3u8?k=1797727919p71i002i232i531Sec0c09b4a3905c47256680941f4ce5ec|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", R24
-https://s.viks.tv/563/index.m3u8?k=1797707480p281i441i55i02S8b4eee02f740ea07f0e624a0842b595c|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/563/index.m3u8?k=1797727928p71i002i232i531Saae48121926b75fff5c9d52269c049e1|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", RTRPLANETA
-https://s.viks.tv/580/index.m3u8?k=1797707489p281i441i55i02S997879ec28d267614c9187c4afcdce35|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/580/index.m3u8?k=1797727937p71i002i232i531S293091647e83b10241a9173111a5ed8a|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", RUSSIA1
-https://s.viks.tv/544/index.m3u8?k=1797707497p281i441i55i02S582fb5d16ede53d94e7d2ae16dfde5a5|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/544/index.m3u8?k=1797727946p71i002i232i531S32856a5ed31f0c5257c92a4de4b2979b|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", DISCOVERY
-https://s.viks.tv/520/index.m3u8?k=1797707506p281i441i55i02S02a5ffe85eea345b6f731afde4f7055d|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/520/index.m3u8?k=1797727955p71i002i232i531Sc219caac43aef02293ffa2d1f73155f4|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", NATGEOWILD
-https://s.viks.tv/564/index.m3u8?k=1797707515p281i441i55i02Sc160f75b4142d56f9515e4553227110b|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/564/index.m3u8?k=1797727963p71i002i232i531Sf3790be25a4c526d22577a59cb246f5e|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", RUSSIARTR
-https://s.viks.tv/580/index.m3u8?k=1797707523p281i441i55i02S135be8ff16853025dc37a1af3875497a|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/580/index.m3u8?k=1797727972p71i002i232i531S703f935b96eed53de9f34251826d651b|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
 #EXTINF:-1 group-title="Live TV", Paramount
-https://s.viks.tv/182/index.m3u8?k=1797707532p281i441i55i02Sf840be0af42ba583316d8fc6a62e876d|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
+https://s.viks.tv/182/index.m3u8?k=1797727981p71i002i232i531Sd21753e16cc9b4b3aaececf3bdfc423a|Referer=https://viks.tv/&User-Agent=Mozilla/5.0
 
